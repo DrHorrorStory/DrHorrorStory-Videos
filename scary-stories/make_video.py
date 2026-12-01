@@ -254,8 +254,9 @@ def main(story_path, outdir):
         if si % 10 == 0:
             log(f"scene {si+1}/{len(story['scenes'])} t={frame_i/FPS/60:.1f}min")
     n_total = int(total * FPS)
+    ec = None
     while frame_i < n_total:
-        if (frame_i % 3 == 0) or frame_i == int((total - OUTRO) * FPS):
+        if ec is None or (frame_i % 3 == 0):
             ec = end_card(frame_i / FPS)
         ff.stdin.write(ec.tobytes()); frame_i += 1
     ff.stdin.close(); ff.wait()

@@ -1,0 +1,52 @@
+{
+ "title": "Agatha Christie Vanishes",
+ "cover_text": "The queen of mystery vanished for eleven days",
+ "narrator": "D",
+ "scenes": [
+  {
+   "text": "In December 1926, the world's most famous mystery writer became a real-life mystery.",
+   "visual": "file",
+   "label": "MISSING: A. CHRISTIE"
+  },
+  {
+   "text": "One night, Agatha Christie drives away from her home in Sunningdale, England.",
+   "visual": "car",
+   "label": "SUNNINGDALE, 1926"
+  },
+  {
+   "text": "Next morning, her car is found abandoned at Newlands Corner in Surrey. Headlights on. Her fur coat inside.",
+   "visual": "map",
+   "label": "NEWLANDS CORNER"
+  },
+  {
+   "text": "Police and thousands of volunteers search the hills. Even Arthur Conan Doyle turns to a medium.",
+   "visual": "police",
+   "label": "SEARCH"
+  },
+  {
+   "text": "Her face is in newspapers everywhere. Eleven days pass.",
+   "visual": "news",
+   "label": "Where is Mrs Christie?"
+  },
+  {
+   "text": "Then, at a spa hotel in Harrogate, far to the north, she is recognized.",
+   "visual": "silhouette",
+   "label": "HARROGATE"
+  },
+  {
+   "text": "She had checked in as Teresa Neele. Neele was the surname of her husband's mistress.",
+   "visual": "evidence",
+   "label": "ALIAS: TERESA NEELE"
+  },
+  {
+   "text": "Her family blames memory loss.",
+   "visual": "calendar",
+   "label": "DEC 14"
+  },
+  {
+   "text": "And her autobiography never mentions it. Why she vanished is the one mystery she never solved.",
+   "visual": "file",
+   "label": "CASE: UNEXPLAINED"
+  }
+ ]
+}

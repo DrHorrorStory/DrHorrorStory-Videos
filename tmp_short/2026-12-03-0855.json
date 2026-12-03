@@ -1,0 +1,57 @@
+{
+ "title": "The Mona Lisa Heist",
+ "cover_text": "He walked out of the Louvre with the Mona Lisa",
+ "narrator": "D",
+ "scenes": [
+  {
+   "text": "In 1911, a man in a white smock walked out of the Louvre with the Mona Lisa.",
+   "visual": "file",
+   "label": "Mona Lisa theft"
+  },
+  {
+   "text": "It's Monday, August twenty-first, and the museum is closed. Vincenzo Peruggia, dressed like staff, lifts her off the wall.",
+   "visual": "calendar",
+   "label": "AUG 21"
+  },
+  {
+   "text": "In a stairwell, he ditches the frame. A plumber unlocks a door for him.",
+   "visual": "evidence",
+   "label": "Frame in stairwell"
+  },
+  {
+   "text": "Nobody notices until the next day.",
+   "visual": "news",
+   "label": "Mona Lisa stolen"
+  },
+  {
+   "text": "The poet Apollinaire is arrested. Picasso is questioned. Both are cleared.",
+   "visual": "silhouette",
+   "label": "Suspects cleared"
+  },
+  {
+   "text": "The painting sits in a trunk in Peruggia's Paris apartment for about two years.",
+   "visual": "map",
+   "label": "Paris 1911-1913"
+  },
+  {
+   "text": "In December 1913, he offers it to a Florence art dealer.",
+   "visual": "tape",
+   "label": "Offer: Florence"
+  },
+  {
+   "text": "The dealer brings in the Uffizi's director, and police arrest Peruggia at his hotel.",
+   "visual": "police",
+   "label": "Arrested Dec 1913"
+  },
+  {
+   "text": "His sentence: one year and fifteen days. He serves about seven months.",
+   "visual": "court",
+   "label": "1 yr 15 days"
+  },
+  {
+   "text": "And the Mona Lisa goes home to Paris, more famous than ever.",
+   "visual": "timeline",
+   "label": "Back: 1914"
+  }
+ ]
+}

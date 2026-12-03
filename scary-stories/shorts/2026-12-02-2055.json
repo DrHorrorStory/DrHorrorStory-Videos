@@ -1,0 +1,13 @@
+{"title": "Brides in the Bath", "narrator": "D",
+ "cover_text": "A father's newspaper exposed a deadly pattern",
+ "scenes": [
+  {"text": "In 1915, a grieving father reading a newspaper exposed a killer hiding in plain sight.", "visual": "file", "label": "Brides in the Bath"},
+  {"text": "December 1914, London. A new bride is found dead in her bath.", "visual": "news", "label": "Bride found in bath"},
+  {"text": "In Blackpool, Charles Burnham reads the story and freezes. His daughter Alice died the same way, a year earlier.", "visual": "map", "label": "Blackpool, 1913"},
+  {"text": "Inspector Arthur Neil finds both women married the same man: George Joseph Smith.", "visual": "police", "label": "Scotland Yard"},
+  {"text": "Then a third bride, Bessie Mundy, in Herne Bay. Each wife had left him money.", "visual": "board", "label": "Third bride, 1912"},
+  {"text": "Pathologist Bernard Spilsbury shows the tubs were too small for an accidental slip.", "visual": "evidence", "label": "Dr Spilsbury"},
+  {"text": "At the Old Bailey, jurors hear all three deaths as one pattern. Guilty, in about twenty minutes.", "visual": "court", "label": "Guilty"},
+  {"text": "Smith is hanged in August 1915.", "visual": "calendar", "label": "13 Aug 1915"},
+  {"text": "And that pattern evidence? It became a landmark precedent for murder trials to come.", "visual": "tape", "label": "Precedent set"}
+ ]}

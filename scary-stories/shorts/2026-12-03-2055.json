@@ -1,0 +1,13 @@
+{"title": "Dillinger's Wooden Gun", "narrator": "D",
+ "cover_text": "He broke out of jail with a wooden gun",
+ "scenes": [
+  {"text": "John Dillinger escapes Indiana's strongest jail with a gun he says he carved from wood.", "visual": "file", "label": "John Dillinger"},
+  {"text": "March third, 1934. The famous bank robber is locked up in Crown Point, awaiting trial.", "visual": "map", "label": "Crown Point, Indiana"},
+  {"text": "He later claims the pistol is just wood, a razor handle and black shoe polish.", "visual": "evidence", "label": "Wood + shoe polish"},
+  {"text": "He bluffs the guards, rounds them up, and grabs two machine guns.", "visual": "jail", "label": "Guards locked up"},
+  {"text": "Then he asks which car is fastest. It's the sheriff's own Ford.", "visual": "car", "label": "The sheriff's Ford"},
+  {"text": "He drives it into Illinois, a federal crime. Now the FBI joins the hunt.", "visual": "police", "label": "Into Illinois"},
+  {"text": "Some historians think a real gun was smuggled in.", "visual": "news", "label": "A real gun?"},
+  {"text": "Less than five months later, federal agents shoot him dead outside a Chicago movie theater.", "visual": "calendar", "label": "July 22, 1934"},
+  {"text": "And the sheriff's Ford? In 2021, it finally returned to that same jail.", "visual": "timeline", "label": "2021: Back"}
+ ]}

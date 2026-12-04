@@ -1,0 +1,52 @@
+{
+ "title": "Great Brink's Robbery",
+ "cover_text": "They waited six years for the clock to run out",
+ "narrator": "D",
+ "scenes": [
+  {
+   "text": "Eleven men pull off America's biggest robbery, then wait six years for the clock to run out.",
+   "visual": "news",
+   "label": "$2.7 million heist"
+  },
+  {
+   "text": "January seventeenth, 1950. The Brink's depot in Boston's North End.",
+   "visual": "calendar",
+   "label": "JAN 17 1950"
+  },
+  {
+   "text": "Seven men slip inside with copied keys, wearing chauffeur's caps and rubber Halloween masks.",
+   "visual": "silhouette",
+   "label": "Halloween masks"
+  },
+  {
+   "text": "They tie up five employees and take over one point two million dollars in cash.",
+   "visual": "evidence",
+   "label": "$1.2M in cash"
+  },
+  {
+   "text": "The plan? Lie low until the six-year statute of limitations runs out.",
+   "visual": "board",
+   "label": "6-year deadline"
+  },
+  {
+   "text": "But Joseph \"Specs\" O'Keefe lands in prison for another crime, furious about his share.",
+   "visual": "jail",
+   "label": "Specs O'Keefe"
+  },
+  {
+   "text": "He survives an attempt on his life. In January 1956, he talks to the FBI.",
+   "visual": "police",
+   "label": "January 1956"
+  },
+  {
+   "text": "Days before the deadline, the gang is rounded up. Eight get life sentences.",
+   "visual": "court",
+   "label": "Life sentences"
+  },
+  {
+   "text": "Most of the cash has never been found.",
+   "visual": "map",
+   "label": "Still missing"
+  }
+ ]
+}

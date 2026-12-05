@@ -1,0 +1,647 @@
+{
+ "title": "Line One, Larch Street",
+ "narrator": "D",
+ "thumbnail_visual": "phone",
+ "thumbnail_text": "SHE CALLED FROM 1998",
+ "youtube_title": "The 911 Call Came From My Own House While I Was at Work",
+ "door_number": "411",
+ "description": "Ren is an overnight 911 dispatcher in snowbound Montana, and at 2:14 every morning a call comes in from her own empty house. On the line is a whispering little girl hiding from a man in the hallway who is wearing her daddy's coat, and the girl knows things only Ren could know. Every night the line stays open a little longer, and every night the thing in the coat gets closer to finding out who she's talking to.\n\nTurn off the lights, put your headphones in, and don't pick up if your own number calls.\n\nAn original animated horror story, narrated with calm ambient music — about 30 minutes, perfect for late nights or falling asleep. New scary stories every day. Subscribe so you don't miss the next one.\n\nIn this video:\n• scary stories\n• horror stories\n• animated horror stories\n• scary stories to fall asleep to\n• long scary stories\n• creepy stories\n• horror narration\n• 911 dispatcher horror stories\n• winter horror stories\n• creepy phone call stories\n\n#scarystories #horrorstories #911dispatcher #winterhorror #creepystories",
+ "tags": [
+  "scary stories",
+  "horror stories",
+  "long scary stories",
+  "animated horror stories",
+  "creepy stories",
+  "scary stories to fall asleep to",
+  "horror narration",
+  "original horror story",
+  "911 dispatcher horror stories",
+  "creepy phone call stories",
+  "winter horror stories",
+  "night shift horror stories",
+  "time loop horror story",
+  "snowed in horror story"
+ ],
+ "tropes": "Night-shift 911 dispatcher; calls from your own address; time-slip phone call (glitch); missing father; thing wearing a dead parent's coat; snowbound Montana cold snap; hide-until-morning",
+ "premise": "Montana 911 dispatcher gets calls at 2:14 AM from her own empty house: her seven-year-old self in 1998, hiding from a thing wearing her missing dad's coat; she keeps the line open until dawn and lures the thing into the snow, finding her father's body on the river ice, but the old report now says the lady never came back, and the 'Ren' writing this reads too slowly while the real one calls from the cold.",
+ "scenes": [
+  {
+   "text": "The nine one one call came from my own house, at two fourteen in the morning, while I was the one sitting at the console answering it.",
+   "visual": "phone"
+  },
+  {
+   "text": "And the little girl on the line was whispering that there was a man in her hallway, wearing her daddy's coat.",
+   "visual": "eyes"
+  },
+  {
+   "text": "My name is Ren Alvarez. I'm thirty-four, and for the last six years I've worked the overnight shift as a nine one one dispatcher for Garnet County, Montana.",
+   "visual": "figure"
+  },
+  {
+   "text": "Garnet County is big and empty. Eleven hundred square miles, two stoplights, one dispatch center, and on most winter nights, just me.",
+   "visual": "town"
+  },
+  {
+   "text": "If you've never worked dispatch, here's what it's like. Hours of nothing. Coffee. Crossword puzzles. Then one ring, and someone's worst night lands in your headset.",
+   "visual": "desk"
+  },
+  {
+   "text": "You learn to stay calm. You learn to talk slow. You learn that the voice on the other end needs you to sound like nothing in the world could ever surprise you.",
+   "visual": "desk"
+  },
+  {
+   "text": "I'm telling you all this so you understand. I don't spook. I've talked people through car wrecks and chimney fires and worse.",
+   "visual": "phone"
+  },
+  {
+   "text": "But I've spent the last week trying to figure out how to write this down. And I think I finally have to, tonight, between calls.",
+   "visual": "eyes"
+  },
+  {
+   "text": "My house is a narrow two-story place with green shutters at the end of Larch Street, backed up against a field that runs down to the Clearwater River. My grandmother raised me there after my dad left and my mom fell apart for a while.",
+   "visual": "house"
+  },
+  {
+   "text": "I still sleep in my childhood bedroom upstairs. I know how that sounds. But the big bedroom was my grandmother's, and I've never been able to make myself move into it.",
+   "visual": "bedroom"
+  },
+  {
+   "text": "It started on the first Monday in December, during the cold snap. Twenty-six below in town. The kind of cold that makes the windows tick.",
+   "visual": "clock"
+  },
+  {
+   "text": "At two fourteen in the morning, line one lit up. A landline call. Our system shows the address that the phone line is registered to.",
+   "visual": "desk"
+  },
+  {
+   "text": "The address on my screen was four eleven Larch Street, Coldwater. My address. My grandmother's old house, where I've lived alone since she passed.",
+   "visual": "door",
+   "door_number": "411"
+  },
+  {
+   "text": "I remember actually laughing, a little. I figured it was a glitch in the system. Then I picked up and said what I always say. Garnet County nine one one, what's the address of your emergency?",
+   "visual": "phone"
+  },
+  {
+   "text": "There was breathing. Small, fast breathing. Then a little girl whispered, so quietly I had to press the headset against my ear.",
+   "visual": "phone"
+  },
+  {
+   "text": "She said, there's a man in the hallway. He's wearing my daddy's coat. But it's not my daddy.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Every bit of training kicked in. I asked her name. I asked if she was safe. I asked where she was in the house.",
+   "visual": "desk"
+  },
+  {
+   "text": "She said she was in her bedroom, under the covers. She said the man was standing at the end of the hall, by the bathroom, and he wasn't moving.",
+   "visual": "hallway"
+  },
+  {
+   "text": "She said, he keeps saying my name. He keeps saying, come on out, kiddo, it's Daddy. But his voice is too slow. Like he's reading it.",
+   "visual": "hallway"
+  },
+  {
+   "text": "I asked her name again. She didn't answer. She said, he's turning around. And the line went dead.",
+   "visual": "phone"
+  },
+  {
+   "text": "I called back immediately. The number on my screen was my own landline. My grandmother's number, the one I never bothered to cancel. It rang and rang in my empty house.",
+   "visual": "desk"
+  },
+  {
+   "text": "I radioed Deputy Cal Hollis, who was parked out by the interstate. He got to Larch Street in eleven minutes. I gave him the code to the lockbox on my own back door.",
+   "visual": "road"
+  },
+  {
+   "text": "He walked through every room. He checked the closets and under the beds. He told me the house was empty, the heat was on, and every door was locked from the inside.",
+   "visual": "house"
+  },
+  {
+   "text": "Then he said something I didn't love. He said, Ren, the phone in your kitchen is off the hook. It's lying on the counter.",
+   "visual": "house"
+  },
+  {
+   "text": "I hadn't touched that phone in months. I only kept it because it still had my grandmother's handwriting on a sticky note beside it. Emergency numbers, in her loopy blue pen.",
+   "visual": "bedroom"
+  },
+  {
+   "text": "My supervisor checked the system in the morning and called it a line fault. Cold weather, frozen junction box, crossed wires. It happens out here.",
+   "visual": "clock"
+  },
+  {
+   "text": "I wanted to believe that. I really did. But crossed wires don't whisper. And crossed wires don't say, come on out, kiddo.",
+   "visual": "desk"
+  },
+  {
+   "text": "Because that was the part I hadn't told Cal. That was what my dad used to call me. Kiddo. Every single day, until the winter I turned seven, when he walked out of that house and never came back.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I need to tell you about my dad, so the rest of this makes sense.",
+   "visual": "house"
+  },
+  {
+   "text": "Danny Alvarez was a lineman for the power company. Big laugh. Terrible singer. He wore a heavy brown canvas work coat with a corduroy collar and a broken zipper that he fixed with a safety pin.",
+   "visual": "figure"
+  },
+  {
+   "text": "In January of nineteen ninety eight, during a cold snap a lot like this one, he left the house in the middle of the night. My mom said he just left. No note. No call. Nothing.",
+   "visual": "town"
+  },
+  {
+   "text": "His truck was still in the driveway. His wallet was on the dresser. Everyone in town had a theory. Gambling debts, another woman, a breakdown. My mom never said which one she believed.",
+   "visual": "road"
+  },
+  {
+   "text": "The truth is, I don't remember that night. I remember going to bed. I remember waking up in the morning with a deputy carrying me down the stairs. Everything in between is just gone.",
+   "visual": "bedroom"
+  },
+  {
+   "text": "Mom had a little memorial stone made for him, years later, out at the Coldwater cemetery. There's nothing under it. She said she just needed somewhere to stand.",
+   "visual": "graveyard"
+  },
+  {
+   "text": "I grew up being the girl whose dad walked out. In a town of nine hundred people, that becomes your whole name. Oh, you're Danny's girl. Shame about Danny.",
+   "visual": "town"
+  },
+  {
+   "text": "I think that's part of why I took the dispatch job. Somebody has to be the voice that stays on the line. Nobody stayed on the line for us.",
+   "visual": "figure"
+  },
+  {
+   "text": "So that was the first night. I told myself a hundred times that the word kiddo was a coincidence. Lots of dads say kiddo.",
+   "visual": "desk"
+  },
+  {
+   "text": "On Tuesday, I got to work early and asked our tech guy, Marisol, to check the line. She ran every test she had. Clean. No faults. No crossed wires.",
+   "visual": "clock"
+  },
+  {
+   "text": "And at two fourteen in the morning, line one lit up again. Four eleven Larch Street.",
+   "visual": "clock"
+  },
+  {
+   "text": "This time I didn't say my usual greeting. I said, hi, sweetheart. It's the lady from last night. Are you okay?",
+   "visual": "phone"
+  },
+  {
+   "text": "The girl whispered, you came back. Then she said, he's in the hallway again. He's closer now. He's by my door.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I asked her what he looked like, besides the coat. She took a long time to answer. She said, he's too tall for the hallway. He has to bend his neck. And his face is like a picture of Daddy that got wet.",
+   "visual": "hallway"
+  },
+  {
+   "text": "I asked her name, and this time she told me. She said, my name is Renata, but everybody calls me Ren.",
+   "visual": "phone"
+  },
+  {
+   "text": "I don't know how long I sat there. Marisol said later I didn't move or speak for almost a full minute. I just stared at the address on my screen.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Then the training took over again, because there was a scared child on my line, and it didn't matter who she was. I asked her, Ren, what's today's date?",
+   "visual": "desk"
+  },
+  {
+   "text": "She said, it's January. It's a school night. Daddy went outside to check the pipes because they were freezing, and then he came back in, but he came back wrong.",
+   "visual": "phone"
+  },
+  {
+   "text": "Freezing pipes. I knew that detail. My mother told it to me once, when I was a teenager. The last thing Dad said that night was that he was going down to the crawlspace to check the pipes.",
+   "visual": "basement"
+  },
+  {
+   "text": "I said, Ren, I need you to listen to me very carefully. Is there somewhere you can hide? Somewhere small that he can't fit?",
+   "visual": "phone"
+  },
+  {
+   "text": "She said, the cubby. And my whole body went cold.",
+   "visual": "attic"
+  },
+  {
+   "text": "The cubby was a little door in the wall of my upstairs bedroom closet. It opened into the crawlspace behind the knee wall of the attic. I used to hide my diary in there. I'd completely forgotten it existed.",
+   "visual": "attic"
+  },
+  {
+   "text": "I said, go to the cubby. Go now, quietly. Pull the door shut and stay there until I tell you it's safe. Can you do that?",
+   "visual": "phone"
+  },
+  {
+   "text": "She said okay. I heard a door creak. I heard her breathing get closer and muffled, like she'd put the phone under her shirt. And then I heard something else.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Footsteps. Slow, heavy, uneven footsteps. Like someone walking on a broken ankle and not caring. And then a voice, very close to the phone, saying, kiddo. Kiddo. Where'd you go, kiddo?",
+   "visual": "hallway"
+  },
+  {
+   "text": "The line went dead.",
+   "visual": "phone"
+  },
+  {
+   "text": "I sent Cal again. He found my house empty again. The kitchen phone was off the hook again. And this time he found something else.",
+   "visual": "road"
+  },
+  {
+   "text": "He said, Ren, did you know there's a little door in your bedroom closet? It's open. And there's an old phone cord running into it, all chewed up, like it was pulled through from somewhere else.",
+   "visual": "attic"
+  },
+  {
+   "text": "I left work at six that morning and drove home in the dark with my hands shaking on the wheel. I went straight up to my closet.",
+   "visual": "clock"
+  },
+  {
+   "text": "The cubby door was standing open. I hadn't seen it since I was a kid. My grandmother must have wallpapered over it after we moved in with her, because there were torn strips of faded roses around the frame.",
+   "visual": "attic"
+  },
+  {
+   "text": "Inside, in the dust, there was an old beige phone. The kind with a long curly cord. The cord ran back into the darkness of the crawlspace and simply ended, like someone had cut it with scissors.",
+   "visual": "attic"
+  },
+  {
+   "text": "And next to the phone, written in the dust with a finger, in letters that were wobbly and backwards in places, was one word. HURRY.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I sat on my closet floor for a long time, staring at that word. Then I did something I'm not proud of. I shut the cubby door, and I pushed my dresser in front of it.",
+   "visual": "attic"
+  },
+  {
+   "text": "I didn't sleep that day. I went to the county records office as soon as it opened and asked for the incident report from January of nineteen ninety eight. Missing person, Daniel Alvarez.",
+   "visual": "desk"
+  },
+  {
+   "text": "The clerk, an older woman named Pat, knew who I was. She gave me that small-town look, half sympathy, half curiosity. She said she'd have to dig it out of storage. Come back tomorrow.",
+   "visual": "desk"
+  },
+  {
+   "text": "That night was Wednesday. I'll be honest. I thought about calling in sick. I thought about driving to my mom's place in Billings and never coming back to Larch Street.",
+   "visual": "house"
+  },
+  {
+   "text": "But I kept thinking about that little girl in the dark, holding a phone under her shirt, waiting for a lady to tell her it was safe. Waiting for me.",
+   "visual": "figure"
+  },
+  {
+   "text": "Before I left, I wrote a sticky note and put it on the kitchen phone, right next to my grandmother's old one. It said, in my handwriting, if you're scared, stay hidden. I'm coming.",
+   "visual": "desk"
+  },
+  {
+   "text": "So I went to work. I made coffee. I watched the clock. Midnight. One. Two. Two ten. Two thirteen.",
+   "visual": "clock"
+  },
+  {
+   "text": "Two fourteen. Line one. Four eleven Larch Street.",
+   "visual": "phone"
+  },
+  {
+   "text": "I said, Ren, it's me. Are you in the cubby? She whispered, yes. She said, I've been in here a really long time. Is it morning yet?",
+   "visual": "phone"
+  },
+  {
+   "text": "I looked at my clock. Two fourteen. It was always two fourteen when she called. I asked her if she could see a clock. She said, the glow ones on my radio. It says two fourteen. It's said two fourteen forever.",
+   "visual": "clock"
+  },
+  {
+   "text": "That's when I understood something I really didn't want to understand. For her, it wasn't three different nights. It was one night. The same long minute, stretched out, and I kept falling into it.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I asked her where the man was. She said he was in the closet. Right outside the cubby door. She said he wasn't knocking. He was just breathing against it.",
+   "visual": "attic"
+  },
+  {
+   "text": "I could hear it. Long, slow, wet breaths, too deep for any person, with a little click at the end of each one, like a stuck valve.",
+   "visual": "phone"
+  },
+  {
+   "text": "She said, he keeps putting his fingers under the door. They're really long. They're the same color as the coat.",
+   "visual": "attic"
+  },
+  {
+   "text": "I told her she was the bravest kid I'd ever talked to. I told her to scoot back, all the way back, behind the boxes, where his fingers couldn't reach.",
+   "visual": "phone"
+  },
+  {
+   "text": "And then the breathing stopped, and a man's voice came through the cubby door, close and calm and almost bored. It said, who's she talking to?",
+   "visual": "eyes"
+  },
+  {
+   "text": "Not to the girl. To me. It was asking about me.",
+   "visual": "phone"
+  },
+  {
+   "text": "Then it said, I can hear you, lady. I can hear you on the line. You sound just like her. All grown up.",
+   "visual": "eyes"
+  },
+  {
+   "text": "The line went dead. And this time, when I looked down, I realized I'd squeezed my coffee mug so hard that the handle had snapped off in my hand.",
+   "visual": "desk"
+  },
+  {
+   "text": "Thursday morning, Pat from the records office had the file waiting for me in a brown folder held together with a rubber band that crumbled when I touched it.",
+   "visual": "clock"
+  },
+  {
+   "text": "Most of it was what I expected. Daniel Alvarez, age thirty-six, reported missing by his wife at six fifteen AM. Last seen around two AM, going to check frozen pipes.",
+   "visual": "desk"
+  },
+  {
+   "text": "Then I got to the part about me. And my hands started shaking all over again.",
+   "visual": "desk"
+  },
+  {
+   "text": "The deputy wrote that the child, Renata, age seven, was found in a crawlspace behind the upstairs closet at approximately six forty AM, cold but unharmed.",
+   "visual": "desk"
+  },
+  {
+   "text": "He wrote that the child repeated, quote, the nine one one lady told me to stay here until she says it's safe, unquote.",
+   "visual": "eyes"
+  },
+  {
+   "text": "And underneath, in different handwriting, someone had added a note. Dispatch records show no nine one one call from this residence on this date.",
+   "visual": "desk"
+  },
+  {
+   "text": "I sat in my car in the records office parking lot and I cried. Not because I was scared, though I was. Because for twenty-eight years I'd thought my dad just left. And he didn't. Something came in from the cold wearing his coat.",
+   "visual": "graveyard"
+  },
+  {
+   "text": "I drove out to the cemetery and stood at his little memorial stone in the snow. There was nothing under it, like Mom said. But I talked to it anyway. I told him I was sorry I didn't remember.",
+   "visual": "road"
+  },
+  {
+   "text": "And I swear, while I was standing there, my cell phone buzzed in my pocket. A missed call. From my own landline. At two fourteen in the afternoon.",
+   "visual": "graveyard"
+  },
+  {
+   "text": "There was a voicemail. Eleven seconds of breathing, slow and wet, with that little click at the end. And then the voice, the calm, bored one, saying, she's still in here, lady. I'm still waiting.",
+   "visual": "phone"
+  },
+  {
+   "text": "When I got home, the dresser had been pushed away from the closet. Not knocked over. Pushed, slowly and neatly, a foot to the left. There were long scrape marks in the floorboards.",
+   "visual": "house"
+  },
+  {
+   "text": "The cubby door was open again. And the sticky note I'd left on the kitchen phone was lying inside it, folded in half, damp, like someone had held it in a cold hand for a very long time.",
+   "visual": "attic"
+  },
+  {
+   "text": "Here's what I worked out on Thursday afternoon, sitting at my grandmother's kitchen table with the incident report spread out in front of me and every light in the house on.",
+   "visual": "house"
+  },
+  {
+   "text": "In the report, little Ren stays in the cubby until morning. She's found at six forty. She survives. That's the past. That already happened. I'm proof of it.",
+   "visual": "desk"
+  },
+  {
+   "text": "But the report also says she stayed there because the nine one one lady told her to stay until she said it was safe. Which means the lady had to stay on the line. All night. Until morning.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Except every call so far had cut off after a few minutes. I'd never once been able to stay with her. Every time the line dropped, that thing got a little closer to her.",
+   "visual": "clock"
+  },
+  {
+   "text": "So what happens if I can't keep her in that cubby until six forty? What happens to the girl in the crawlspace? And what happens to me?",
+   "visual": "eyes"
+  },
+  {
+   "text": "I called Marisol and told her everything. She didn't laugh. She was quiet for a while, and then she said, the line always drops on our end, Ren. Not theirs. Our system times out ghost calls after four minutes.",
+   "visual": "desk"
+  },
+  {
+   "text": "She said, I can turn the timeout off for line one. But if I do that, and something goes wrong, nobody can call in on that line. You'd be off the board.",
+   "visual": "desk"
+  },
+  {
+   "text": "I asked Cal to come sit in the dispatch center with me, to cover the other lines. He showed up at midnight with a thermos of soup from his wife and didn't ask a single question. That's Cal.",
+   "visual": "clock"
+  },
+  {
+   "text": "Out in the parking lot, the snow was coming sideways. The plows had been running all night just to keep the highway open. I remember thinking it was exactly the kind of night my dad would have been called out to fix a downed line.",
+   "visual": "road"
+  },
+  {
+   "text": "Marisol sat at the tech desk with her coat still on. Nobody talked much. The wind was screaming across the parking lot, and the heater kept clanking.",
+   "visual": "desk"
+  },
+  {
+   "text": "One thirty. One fifty. Two oh five. Two twelve. Two thirteen.",
+   "visual": "clock"
+  },
+  {
+   "text": "Two fourteen. Line one. Four eleven Larch Street. I picked up.",
+   "visual": "phone"
+  },
+  {
+   "text": "I said, Ren. It's me. I'm here, and I'm not hanging up this time. Not until morning. Okay?",
+   "visual": "phone"
+  },
+  {
+   "text": "There was a long pause. And then her tiny voice said, you promise? And I said, I promise. I'm right here.",
+   "visual": "eyes"
+  },
+  {
+   "text": "She said he was still outside the cubby door. She said he'd stopped saying kiddo. Now he was just saying a word over and over, and she didn't know what it meant.",
+   "visual": "attic"
+  },
+  {
+   "text": "Then she said, he's really mad now. He's saying I took something of his. He says the lady on the phone belongs to him.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I asked her what word. She whispered it. She said, he keeps saying, Larch. Larch. Larch.",
+   "visual": "phone"
+  },
+  {
+   "text": "I didn't understand at first. And then Marisol, who'd been listening on the monitor, went pale and pointed at my screen.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Line two had lit up. Then line three. All of them, every line we had, lighting up one after another. Every single one showed the same address. Four eleven Larch Street.",
+   "visual": "phone"
+  },
+  {
+   "text": "Cal grabbed line two and said, Garnet County nine one one. Then he just held the headset away from his ear and looked at me. I could hear it from my chair. Breathing. Slow and wet. Click.",
+   "visual": "desk"
+  },
+  {
+   "text": "It was calling us. It was calling in on every line. It wasn't trying to get into the cubby anymore. It was trying to get to me.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Through my headset, little Ren said, the man went away. He went downstairs. I can hear him in the kitchen. He's on the phone.",
+   "visual": "phone"
+  },
+  {
+   "text": "And all at once I understood. The phone in the kitchen. The one that was always off the hook when Cal arrived. It wasn't her phone. She had the old beige one in the cubby. The kitchen phone was his.",
+   "visual": "house"
+  },
+  {
+   "text": "Every night, I'd thought I was the only one reaching across. I wasn't. That thing had been following my voice, the way a dog follows a scent. Back through the line. Toward now.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Then Cal's radio crackled. A passing snowplow driver was calling in. He said there were lights on at four eleven Larch Street. Every light in the house. And somebody standing in the upstairs window.",
+   "visual": "road"
+  },
+  {
+   "text": "My house. In the present. Tonight. I had turned every one of those lights off before I left, because I couldn't stand to sleep with them on and I couldn't stand to leave them on for nobody.",
+   "visual": "house"
+  },
+  {
+   "text": "Little Ren said, lady? He's coming back upstairs. He's being quiet now. He's being really, really quiet.",
+   "visual": "phone"
+  },
+  {
+   "text": "I made a decision then that I still can't fully explain. I took off my headset and handed it to Marisol. I said, keep talking to her. Don't hang up. Tell her to stay put until you say it's safe.",
+   "visual": "figure"
+  },
+  {
+   "text": "Marisol said, Ren, where are you going? And I said, home. Because the report said the child was found at six forty. It didn't say who made sure of it.",
+   "visual": "desk"
+  },
+  {
+   "text": "I drove the eleven miles to Coldwater with my hazards on and the defroster roaring. The road was glass. I passed the snowplow pulled over on the shoulder, its driver staring up at my house.",
+   "visual": "car"
+  },
+  {
+   "text": "Every window was blazing yellow. And in my upstairs bedroom window stood a tall shape, bent at the neck to fit under the ceiling, wearing a brown canvas coat.",
+   "visual": "house"
+  },
+  {
+   "text": "It wasn't looking down at the street. It was looking right at my headlights. Right at me. And slowly, very slowly, it raised one long gray hand and waved.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I sat in my car for maybe thirty seconds. The radio was open to dispatch, and I could hear Marisol's voice, soft and steady, saying, you're doing so good, sweetheart. Stay right there.",
+   "visual": "car"
+  },
+  {
+   "text": "I unlocked the back door with my own key. The kitchen was warm. Too warm. The phone was off the hook on the counter, and from the receiver I could hear Marisol's voice, very faint, still talking.",
+   "visual": "door",
+   "door_number": "411"
+  },
+  {
+   "text": "The stairs were at the end of the hall. I could see shadows moving up there, strange long shadows that didn't match anything in the house.",
+   "visual": "hallway"
+  },
+  {
+   "text": "I didn't sneak. I'd decided on the drive that sneaking was what it wanted. Instead I walked to the bottom of the stairs, and I said, as loud and as clear as I could, I'm right here.",
+   "visual": "figure"
+  },
+  {
+   "text": "The house went silent. Then the floor creaked upstairs, and the shadows changed direction. Toward the stairs. Toward me.",
+   "visual": "hallway"
+  },
+  {
+   "text": "It came down slowly. First the boots, my father's work boots, unlaced. Then the coat, with the corduroy collar and the safety pin. Then the hands, gray and too long, sliding along the rail.",
+   "visual": "eyes"
+  },
+  {
+   "text": "And then the face. Ren had described it perfectly, at seven years old. It looked like a picture of my dad that had been left out in the rain. All the parts were there. They just weren't where they belonged anymore.",
+   "visual": "eyes"
+  },
+  {
+   "text": "It stopped halfway down and bent its neck to look at me. And it said, in that slow, reading-aloud voice, hi, kiddo. You got so big.",
+   "visual": "hallway"
+  },
+  {
+   "text": "I did the only thing I could think of. I turned around and walked out the back door into the snow, and I didn't look back. I left the door wide open behind me.",
+   "visual": "figure"
+  },
+  {
+   "text": "I walked across the backyard, past my grandmother's frozen birdbath, through the gap in the fence, into the field that runs down to the river. The snow came up to my knees.",
+   "visual": "forest"
+  },
+  {
+   "text": "Behind me I could hear it following. Those uneven steps. That breathing. The click. It wanted me more than it wanted her. I was the one who'd been talking to it. I was the voice on the line.",
+   "visual": "eyes"
+  },
+  {
+   "text": "The cold was unbelievable. My eyelashes froze together. Every breath felt like swallowing broken glass. But I kept thinking about the report. Six forty. I just had to keep it busy until six forty.",
+   "visual": "forest"
+  },
+  {
+   "text": "I kept walking until I reached the edge of the frozen river, and then I kept walking along the bank, with the cold so deep my face stopped hurting, which is a bad sign out here.",
+   "visual": "lake"
+  },
+  {
+   "text": "The moon came out from behind the clouds. Out on the river, in the middle of the ice, I saw a dark shape. A man, lying very still, half buried in old snow. Wearing only a flannel shirt.",
+   "visual": "lake"
+  },
+  {
+   "text": "I knew it was my dad before I could see his face. I don't know how. I think some part of me had always known he never went far.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Behind me the thing in his coat stopped walking. I turned around. It was standing maybe twenty feet away, between me and the house, and it was smiling with my father's mouth.",
+   "visual": "figure"
+  },
+  {
+   "text": "It said, he went out to check the pipes, kiddo. I went in. It's so cold out here. It's always so cold. And you have such a warm house.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I don't know how long we stood there. I just know that at some point, the sky started turning gray in the east. And I heard my cell phone ringing in my pocket.",
+   "visual": "clock"
+  },
+  {
+   "text": "It was Marisol. She was crying. She said, six forty. It's six forty, Ren. I told her it was safe. And the line just went quiet. But not dead. Quiet. Like she put the phone down and walked away.",
+   "visual": "phone"
+  },
+  {
+   "text": "When I looked up, the thing was gone. There was only the empty brown coat, lying in the snow where it had been standing, the corduroy collar stiff with frost.",
+   "visual": "eyes"
+  },
+  {
+   "text": "Cal found me twenty minutes later, sitting in the snow beside the coat, staring at the river. He wrapped me in his own jacket. He called it in. They found my dad's body on the ice that afternoon, exactly where I said.",
+   "visual": "road"
+  },
+  {
+   "text": "The coat, though. When the deputies went back for the coat, it was gone. There were no tracks leading away from where it had been lying. Just a flat, empty patch of snow the shape of a man.",
+   "visual": "road"
+  },
+  {
+   "text": "The coroner says it's impossible. A man missing twenty-eight years doesn't just turn up on the river ice looking like he lay down a few hours ago. But he did. We buried him under his stone, finally, last Saturday.",
+   "visual": "graveyard"
+  },
+  {
+   "text": "I thought that was the end. I really did. Mom came up from Billings. We packed up the beige phone and burned it in the yard. Marisol turned the timeout back on for line one. I slept for fourteen hours straight.",
+   "visual": "house"
+  },
+  {
+   "text": "I even went back to the records office and asked Pat for one more look at the nineteen ninety eight file, to see if anything had changed. Something had.",
+   "visual": "desk"
+  },
+  {
+   "text": "At the bottom of the deputy's report, there was a new line I'd never seen. The child stated that a lady came and took the bad man away into the snow, and that the lady never came back.",
+   "visual": "desk"
+  },
+  {
+   "text": "Which is strange, because I did come back. I'm sitting here at my console right now, writing this between calls.",
+   "visual": "eyes"
+  },
+  {
+   "text": "I remember walking into the snow. I remember the river, and my dad on the ice, and the sky going gray. I remember Cal wrapping me in his jacket. I just don't remember the walk back to the house.",
+   "visual": "figure"
+  },
+  {
+   "text": "Except Marisol keeps looking at me funny. Cal won't sit next to me anymore. And I keep catching myself reading things aloud a little too slowly, like I'm still learning the words.",
+   "visual": "clock"
+  },
+  {
+   "text": "It's two fourteen. Line one is lighting up from Larch Street. And on the line is a woman's voice, very cold, very far away, begging someone to let her back into her warm house.",
+   "visual": "phone"
+  },
+  {
+   "text": "She sounds just like me.",
+   "visual": "eyes"
+  }
+ ]
+}

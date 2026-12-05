@@ -1,0 +1,11 @@
+{"title": "Jack Sheppard", "narrator": "A", "cover_text": "He escaped jail four times in one year",
+ "scenes": [
+  {"text": "In 1724, a London thief escapes jail four times in a single year.", "visual": "file", "label": "London, 1724"},
+  {"text": "Jack Sheppard is a carpenter's apprentice who knows locks and bolts.", "visual": "silhouette", "label": "Carpenter's apprentice"},
+  {"text": "He breaks through a jailhouse roof, then files off his chains and climbs a prison wall.", "visual": "map", "label": "Clerkenwell"},
+  {"text": "Thief-taker Jonathan Wild helps catch him. The court sentences him to hang.", "visual": "court", "label": "Sentenced to death"},
+  {"text": "He slips out of Newgate's condemned cell dressed as a woman.", "visual": "jail", "label": "Newgate Prison"},
+  {"text": "Caught again, he's chained to the floor. He breaks free, climbs the chimney, forces six barred doors, and uses a blanket to reach a neighbor's roof.", "visual": "evidence", "label": "Six barred doors"},
+  {"text": "Weeks later, he's caught again, drunk.", "visual": "police", "label": "Caught again"},
+  {"text": "On November sixteenth, 1724, he hangs at Tyburn, reportedly before two hundred thousand people.", "visual": "calendar", "label": "Nov 16"}
+ ]}

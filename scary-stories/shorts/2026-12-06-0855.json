@@ -1,0 +1,12 @@
+{"title": "Selling the Eiffel Tower", "cover_text": "The con man who sold the Eiffel Tower", "narrator": "A",
+ "scenes": [
+  {"text": "In 1925, a con man sold the Eiffel Tower. Then he tried to sell it again.", "visual": "news", "label": "Paris, 1925"},
+  {"text": "Victor Lustig poses as a French official, with forged government stationery.", "visual": "file", "label": "Forged stationery"},
+  {"text": "He invites top scrap metal dealers to a luxury Paris hotel.", "visual": "board", "label": "Scrap dealers"},
+  {"text": "The tower, he says, will be sold for scrap. Dealer André Poisson pays to win it.", "visual": "evidence", "label": "Sold for scrap"},
+  {"text": "Lustig takes the money and leaves France. Poisson is too embarrassed to go to the police.", "visual": "car", "label": "Leaves France"},
+  {"text": "So Lustig tries the same trick again. This time, a dealer goes to the police.", "visual": "police", "label": "Second attempt"},
+  {"text": "Lustig escapes to America and turns to counterfeiting.", "visual": "map", "label": "United States"},
+  {"text": "Arrested in 1935, he's sent to Alcatraz.", "visual": "jail", "label": "Alcatraz"},
+  {"text": "He dies a prisoner in 1947. The tower never left Paris.", "visual": "calendar", "label": "1947"}
+ ]}

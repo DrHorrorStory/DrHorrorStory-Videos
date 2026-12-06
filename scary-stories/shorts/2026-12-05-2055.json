@@ -1,0 +1,57 @@
+{
+ "title": "The Original Ponzi",
+ "cover_text": "He promised 50% profit in 45 days",
+ "narrator": "D",
+ "scenes": [
+  {
+   "text": "In 1920, a Boston man promises fifty percent profit in forty-five days, and his name becomes a word for fraud.",
+   "visual": "news",
+   "label": "50% IN 45 DAYS"
+  },
+  {
+   "text": "Charles Ponzi is an Italian immigrant who arrived nearly broke.",
+   "visual": "file",
+   "label": "Charles Ponzi"
+  },
+  {
+   "text": "His pitch: postal reply coupons, cheap in postwar Europe, are worth more in America.",
+   "visual": "evidence",
+   "label": "Reply coupons"
+  },
+  {
+   "text": "But the coupon trade never works. Early investors are paid with newcomers' money.",
+   "visual": "board",
+   "label": "NEW MONEY PAYS OLD"
+  },
+  {
+   "text": "In seven months, about thirty thousand people hand him over ten million dollars.",
+   "visual": "map",
+   "label": "Boston, 1920"
+  },
+  {
+   "text": "Postal inspectors find too few coupons exist to cover his profits.",
+   "visual": "police",
+   "label": "Postal inspectors"
+  },
+  {
+   "text": "The Boston Post digs in and wins a Pulitzer Prize.",
+   "visual": "news",
+   "label": "Boston Post exposes"
+  },
+  {
+   "text": "By August 1920, the scheme collapses.",
+   "visual": "calendar",
+   "label": "AUG 1920"
+  },
+  {
+   "text": "Ponzi pleads guilty to mail fraud and goes to prison.",
+   "visual": "court",
+   "label": "Guilty: mail fraud"
+  },
+  {
+   "text": "Deported to Italy in 1934, he dies poor in Brazil in 1949. Today, any scam paying old investors with new money carries his name.",
+   "visual": "silhouette",
+   "label": "Deported 1934"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "title": "The Missingest Man",
+ "cover_text": "A judge said goodbye after dinner and vanished forever",
+ "narrator": "D",
+ "scenes": [
+  {
+   "text": "In 1930, a New York judge said goodbye after dinner and was never seen again.",
+   "visual": "silhouette",
+   "label": "MISSING: AUG 6, 1930"
+  },
+  {
+   "text": "August sixth. Judge Joseph Force Crater spends hours in his chambers going through files.",
+   "visual": "file",
+   "label": "Justice Joseph Crater"
+  },
+  {
+   "text": "Some papers are reportedly destroyed. Others are carried home.",
+   "visual": "evidence",
+   "label": "FILES REMOVED"
+  },
+  {
+   "text": "His clerk cashes checks for him worth more than five thousand dollars.",
+   "visual": "timeline",
+   "label": "$5,150 CASHED"
+  },
+  {
+   "text": "That night he dines with a lawyer and a showgirl on West Forty-Fifth Street.",
+   "visual": "map",
+   "label": "W. 45th St, NYC"
+  },
+  {
+   "text": "Outside, they part ways. Accounts differ on whether he took a cab or simply walked off.",
+   "visual": "car",
+   "label": "LAST SEEN"
+  },
+  {
+   "text": "Police aren't told for almost four weeks.",
+   "visual": "police",
+   "label": "REPORTED SEPT 3"
+  },
+  {
+   "text": "The press calls him the missingest man in New York.",
+   "visual": "news",
+   "label": "Missingest man in New York"
+  },
+  {
+   "text": "In 1939, he's declared legally dead. Police close the file in 1979.",
+   "visual": "court",
+   "label": "LEGALLY DEAD 1939"
+  },
+  {
+   "text": "A 2005 letter claimed murder, but it was never proven. Judge Crater's fate is still unsolved.",
+   "visual": "file",
+   "label": "Unsolved"
+  }
+ ]
+}

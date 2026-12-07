@@ -1,0 +1,13 @@
+{"title": "Baker Street Bank Job", "narrator": "A",
+ "cover_text": "A radio ham heard this bank robbery live",
+ "scenes": [
+  {"text": "In 1971, robbers tunnel into a London bank vault, and a stranger hears it all on his radio.", "visual": "file", "label": "London, Sept 1971"},
+  {"text": "The bank is Lloyds, on Baker Street. Sherlock Holmes's street.", "visual": "map", "label": "Baker Street"},
+  {"text": "The gang takes over a leather goods shop two doors away and digs a tunnel about forty feet long.", "visual": "evidence", "label": "40-foot tunnel"},
+  {"text": "Half a mile away, radio ham Robert Rowlands picks up their walkie-talkie chatter.", "visual": "tape", "label": "Walkie-talkie"},
+  {"text": "He records it and calls Scotland Yard. Police check bank after bank.", "visual": "police", "label": ""},
+  {"text": "Officers even check this vault. The door is locked, so they move on, while the gang is inside.", "visual": "silhouette", "label": "Door locked"},
+  {"text": "Monday morning, staff find the safe deposit boxes ransacked.", "visual": "calendar", "label": "Monday"},
+  {"text": "In 1973, four men are convicted. Three get twelve years.", "visual": "court", "label": "Guilty, 1973"},
+  {"text": "But most of the loot is never recovered.", "visual": "news", "label": "Loot still missing"}
+ ]}

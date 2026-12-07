@@ -1,0 +1,16 @@
+{
+ "title": "The Max Headroom Hijack",
+ "cover_text": "Someone hijacked Chicago TV and vanished",
+ "narrator": "A",
+ "scenes": [
+  {"text": "In 1987, someone hijacked two Chicago TV stations in one night. Nobody knows who.", "visual": "file", "label": "Nov 22, 1987"},
+  {"text": "Nine fourteen p.m., WGN. The sports report cuts to a man in a Max Headroom mask.", "visual": "news", "label": "TV signal hijacked"},
+  {"text": "No words. Just a harsh buzz.", "visual": "silhouette", "label": "Who is he?"},
+  {"text": "Engineers switch frequencies and break his lock in under half a minute.", "visual": "evidence", "label": "Frequency switched"},
+  {"text": "Two hours later, he's back, on public station WTTW, in the middle of Doctor Who.", "visual": "timeline", "label": "11:15 PM"},
+  {"text": "Now there's sound. A distorted voice rants and cackles for ninety seconds, then vanishes.", "visual": "tape", "label": "WTTW-11"},
+  {"text": "The FCC and FBI investigate. It took serious broadcast skill.", "visual": "police", "label": "FCC + FBI"},
+  {"text": "Tips go nowhere. No one is ever identified.", "visual": "board", "label": "Suspects: none"},
+  {"text": "Almost forty years later, the face behind the mask is still a mystery.", "visual": "file", "label": "Still unsolved"}
+ ]
+}

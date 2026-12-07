@@ -1,0 +1,16 @@
+{
+  "title": "The Hatton Garden Heist",
+  "cover_text": "Pensioners drilled into a London vault",
+  "narrator": "D",
+  "scenes": [
+    {"text": "Easter weekend 2015. A gang of pensioners pulls off one of the biggest burglaries in English history.", "visual": "calendar", "label": "EASTER 2015"},
+    {"text": "They slip into a London safe deposit building, climb down a lift shaft, and start drilling.", "visual": "map", "label": "HATTON GARDEN, LONDON"},
+    {"text": "The drill cuts through half a metre of concrete. But a heavy cabinet blocks the way.", "visual": "evidence", "label": "50 CM OF CONCRETE"},
+    {"text": "So they return that Saturday with new gear and break open seventy-three boxes.", "visual": "silhouette", "label": "73 BOXES"},
+    {"text": "Police are alerted, but no one comes. The haul: up to fourteen million pounds.", "visual": "police", "label": "UP TO £14 MILLION"},
+    {"text": "Detectives comb CCTV and spot a white Mercedes. Its plate leads to a seventy-four-year-old.", "visual": "car", "label": "WHITE MERCEDES"},
+    {"text": "Police bug the gang's cars and record them talking.", "visual": "tape", "label": "BUGGED CARS"},
+    {"text": "Four ringleaders plead guilty and get up to seven years.", "visual": "court", "label": "GUILTY"},
+    {"text": "The mystery man called Basil is convicted in 2019. Most of the loot is still missing.", "visual": "news", "label": "BASIL CONVICTED"}
+  ]
+}

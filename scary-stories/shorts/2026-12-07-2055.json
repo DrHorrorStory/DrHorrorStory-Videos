@@ -1,0 +1,57 @@
+{
+ "title": "The Killer Down the Hall",
+ "cover_text": "The killer was a cop working down the hall",
+ "narrator": "D",
+ "scenes": [
+  {
+   "text": "For twenty-three years, this killer was hiding inside the LAPD.",
+   "visual": "file",
+   "label": "COLD CASE 1986"
+  },
+  {
+   "text": "February 1986. Nurse Sherri Rasmussen is found dead in her Van Nuys home.",
+   "visual": "calendar",
+   "label": "FEB 24"
+  },
+  {
+   "text": "Police call it a burglary gone wrong. The case goes cold.",
+   "visual": "police",
+   "label": ""
+  },
+  {
+   "text": "But one clue survives in a freezer: a swab from a bite mark on her arm.",
+   "visual": "evidence",
+   "label": "BITE MARK SWAB"
+  },
+  {
+   "text": "In 2004, a lab tests it. The DNA is a woman's. No database match.",
+   "visual": "timeline",
+   "label": "2004: FEMALE"
+  },
+  {
+   "text": "In 2009, detectives ask which women in her life wanted her gone. One by one, they're ruled out. Except one.",
+   "visual": "board",
+   "label": "WHO WAS SHE?"
+  },
+  {
+   "text": "Her husband's ex-girlfriend, now an LAPD detective working next door to them.",
+   "visual": "silhouette",
+   "label": "LAPD DETECTIVE"
+  },
+  {
+   "text": "Undercover officers grab a cup she throws away. The DNA matches.",
+   "visual": "car",
+   "label": "COVERT DNA SAMPLE"
+  },
+  {
+   "text": "Stephanie Lazarus is arrested in 2009. In 2012, a jury convicts her of first-degree murder.",
+   "visual": "court",
+   "label": "GUILTY"
+  },
+  {
+   "text": "Twenty-seven years to life. Solved by a swab that waited decades.",
+   "visual": "jail",
+   "label": "27 YEARS TO LIFE"
+  }
+ ]
+}

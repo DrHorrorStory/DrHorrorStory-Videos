@@ -1,0 +1,12 @@
+{"title": "Lord Lucan Vanishes", "cover_text": "An earl vanished in 1974. He was never found.", "narrator": "A",
+ "scenes": [
+  {"text": "In 1974, a British earl vanishes overnight, and an inquest later names him a killer.", "visual": "silhouette", "label": "7th Earl of Lucan"},
+  {"text": "November seventh, 1974. At the family's London home, the nanny, Sandra Rivett, is found dead.", "visual": "calendar", "label": "7 Nov 1974"},
+  {"text": "Lady Lucan is attacked too. She survives, escapes, and raises the alarm.", "visual": "police", "label": "London"},
+  {"text": "Lord Lucan is gone. Days later, a car he was using turns up in Newhaven, stained with blood.", "visual": "car", "label": "Newhaven port"},
+  {"text": "In the boot: a length of lead pipe, like the weapon.", "visual": "evidence", "label": "Lead pipe"},
+  {"text": "In 1975, an inquest jury names Lord Lucan as Sandra Rivett's killer. He is never tried.", "visual": "court", "label": "Inquest 1975"},
+  {"text": "Sightings pour in from around the world. None pan out.", "visual": "map", "label": "Sightings worldwide"},
+  {"text": "In 2016, the High Court grants a death certificate, so his son can inherit the title.", "visual": "news", "label": "Declared dead"},
+  {"text": "Where he went that night is still a mystery.", "visual": "file", "label": "Unsolved since 1974"}
+ ]}

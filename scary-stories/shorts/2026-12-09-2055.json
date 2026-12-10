@@ -1,0 +1,16 @@
+{
+ "title": "The Irish Crown Jewels",
+ "cover_text": "The crown jewels vanished. The lock was never forced.",
+ "narrator": "D",
+ "scenes": [
+  {"text": "In 1907, the Irish Crown Jewels vanish from a safe inside Dublin Castle, and the lock was never forced.", "visual": "news", "label": "Crown jewels stolen"},
+  {"text": "Their guardian is Sir Arthur Vicars. He holds the only two keys.", "visual": "silhouette", "label": "Sir Arthur Vicars"},
+  {"text": "The castle has a strong room, but the safe won't fit through its door. So it sits in the library.", "visual": "map", "label": "Dublin Castle"},
+  {"text": "On July third, a cleaner finds the front door already unlocked. Vicars shows little interest.", "visual": "calendar", "label": "JULY 3 1907"},
+  {"text": "Three days later, she finds the strong room door open too. Still, no alarm is raised.", "visual": "file", "label": "Second warning"},
+  {"text": "That same day, a messenger goes to the safe. It's unlocked, and the jewel boxes are empty.", "visual": "evidence", "label": "Empty boxes"},
+  {"text": "King Edward the Seventh arrives in just four days.", "visual": "timeline", "label": "4 days left"},
+  {"text": "An official inquiry blames Vicars for carelessness, and he loses his post. Nobody is ever charged.", "visual": "court", "label": "Negligent"},
+  {"text": "Over a century later, the jewels are still missing. So who had a key?", "visual": "board", "label": "Never recovered"}
+ ]
+}

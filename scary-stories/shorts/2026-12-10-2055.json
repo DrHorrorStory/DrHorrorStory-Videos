@@ -1,0 +1,57 @@
+{
+ "title": "The Dunbar Heist",
+ "narrator": "A",
+ "cover_text": "Fired one day, he pulled an $18.9M heist",
+ "scenes": [
+  {
+   "text": "The biggest cash robbery in American history at the time was planned by the company's own safety inspector.",
+   "visual": "file",
+   "label": "Dunbar Armored 1997"
+  },
+  {
+   "text": "Los Angeles, 1997. Allen Pace checks security at the Dunbar Armored depot.",
+   "visual": "map",
+   "label": "Los Angeles, Sept 1997"
+  },
+  {
+   "text": "He times the cameras and recruits five childhood friends.",
+   "visual": "board",
+   "label": "Six-man crew"
+  },
+  {
+   "text": "The day before the robbery, Dunbar fires him. But he still has a key.",
+   "visual": "calendar",
+   "label": "Fired"
+  },
+  {
+   "text": "After midnight, masked men slip inside. Pace knows the vault is left open during breaks.",
+   "visual": "silhouette",
+   "label": "Vault left open"
+  },
+  {
+   "text": "They load eighteen point nine million dollars into a U-Haul and vanish.",
+   "visual": "car",
+   "label": "$18.9 million"
+  },
+  {
+   "text": "Detectives suspect an inside job, but can't prove it. For two years, the cash gets laundered.",
+   "visual": "police",
+   "label": ""
+  },
+  {
+   "text": "Then one robber pays with money still in its original bank straps.",
+   "visual": "evidence",
+   "label": "Bank straps"
+  },
+  {
+   "text": "Four friends plead guilty and testify. Pace gets twenty-four years.",
+   "visual": "court",
+   "label": "24 years"
+  },
+  {
+   "text": "And millions of dollars? Never found.",
+   "visual": "news",
+   "label": "Millions still missing"
+  }
+ ]
+}

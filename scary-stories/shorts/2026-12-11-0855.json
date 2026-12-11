@@ -1,0 +1,14 @@
+{"title": "The Great Diamond Hoax",
+ "cover_text": "Two cousins fooled America's richest men with planted diamonds",
+ "narrator": "D",
+ "scenes": [
+  {"text": "In 1872, two Kentucky cousins sold America's richest men a diamond field they'd seeded by hand.", "visual": "file", "label": "The Diamond Hoax"},
+  {"text": "San Francisco. Philip Arnold and John Slack arrive with a bag of rough diamonds.", "visual": "map", "label": "San Francisco"},
+  {"text": "Banker William Ralston bites. Charles Tiffany values a sample at one hundred fifty thousand dollars.", "visual": "news", "label": "Tiffany: $150,000"},
+  {"text": "In June 1872, the investors' mining engineer visits the secret site, a remote mesa. Gems are in the dirt. He vouches for it.", "visual": "calendar", "label": "June 1872"},
+  {"text": "Arnold walks away with about five hundred fifty thousand dollars.", "visual": "board", "label": "$550,000"},
+  {"text": "Then government geologist Clarence King goes to the mesa himself.", "visual": "silhouette", "label": "Clarence King"},
+  {"text": "Stones only in dug-up ground. Gems that never form together in nature.", "visual": "evidence", "label": "Salted field"},
+  {"text": "November 1872. The field is exposed as a fraud, salted with stones bought in London.", "visual": "timeline", "label": "Nov 1872"},
+  {"text": "Arnold and Slack are indicted, but never tried. Arnold settles, and goes home to Kentucky.", "visual": "court", "label": "Indicted, never tried"}
+ ]}

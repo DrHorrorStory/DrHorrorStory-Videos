@@ -1,0 +1,17 @@
+{
+  "title": "The Missing Panel",
+  "cover_text": "A stolen masterpiece panel, missing since 1934",
+  "narrator": "A",
+  "scenes": [
+    {"text": "In 1934, a thief stole a piece of Europe's most famous altarpiece. It has never been found.", "visual": "file", "label": "Ghent, 1934 - unsolved"},
+    {"text": "Ghent, Belgium. April tenth. Someone slips into Saint Bavo's Cathedral at night.", "visual": "map", "label": "St Bavo's Cathedral"},
+    {"text": "They take one panel of Van Eyck's masterpiece: The Just Judges.", "visual": "evidence", "label": "The Just Judges"},
+    {"text": "Then the bishop gets a ransom letter. One million francs.", "visual": "news", "label": "One million francs"},
+    {"text": "As proof, the thief returns the panel's painted back through a train station luggage office.", "visual": "board", "label": "Luggage office"},
+    {"text": "The government refuses to pay.", "visual": "court", "label": "Ransom refused"},
+    {"text": "That November, a stockbroker named Arsene Goedertier collapses at a political rally.", "visual": "silhouette", "label": "November 1934"},
+    {"text": "Dying, he tells his lawyer he alone knows where the panel is.", "visual": "tape", "label": "Deathbed words"},
+    {"text": "In his desk: copies of the ransom letters. No painting.", "visual": "police", "label": "Copies found"},
+    {"text": "A copy hangs in its place today. And a Ghent detective is still on the case. So where is it?", "visual": "timeline", "label": "Still missing"}
+  ]
+}

@@ -1,0 +1,14 @@
+{"title": "The Eastern State Tunnel",
+ "cover_text": "Twelve inmates tunneled out under the guards' noses",
+ "narrator": "D",
+ "scenes": [
+  {"text": "Twelve inmates once escaped one of America's most famous prisons through a tunnel dug right under the guards' noses.", "visual": "file", "label": "Eastern State, 1945"},
+  {"text": "This is Eastern State Penitentiary in Philadelphia, and a prisoner named Clarence Klinedinst has a plan.", "visual": "map", "label": "Philadelphia"},
+  {"text": "He cuts a hole through his cell wall and hides it behind a fake panel.", "visual": "evidence", "label": "Fake wall panel"},
+  {"text": "For months, inmates dig in secret, scattering the dirt across the prison yard.", "visual": "timeline", "label": "Months"},
+  {"text": "The tunnel gets electric lights and wooden supports. It drops straight down, then runs nearly a hundred feet past the walls.", "visual": "board", "label": "Nearly 100 feet"},
+  {"text": "On April third, 1945, twelve men slip into the hole and crawl out.", "visual": "calendar", "label": "Apr 3"},
+  {"text": "Among them is famous bank robber Willie Sutton. Police catch him the very same day.", "visual": "police", "label": "Same day"},
+  {"text": "One by one, every escapee is tracked down and brought back.", "visual": "jail", "label": "All recaptured"},
+  {"text": "Guards seal the tunnel, and its location is lost, until archaeologists find it again sixty years later.", "visual": "news", "label": "Tunnel found in 2005"}
+ ]}

@@ -1,0 +1,13 @@
+{"title": "The Canoe Man", "narrator": "A",
+ "cover_text": "Declared dead, then he walked into a police station",
+ "scenes": [
+  {"text": "A man vanishes at sea and is declared dead. Five years later, he walks into a police station.", "visual": "silhouette", "label": "Declared dead"},
+  {"text": "March 2002. John Darwin paddles a canoe out from Seaton Carew, England.", "visual": "map", "label": "Seaton Carew, 2002"},
+  {"text": "He's reported missing. Only his wrecked canoe is found.", "visual": "police", "label": "Lost at sea"},
+  {"text": "He's declared dead. A quarter of a million pounds in life insurance pays out.", "visual": "file", "label": "£250,000 payout"},
+  {"text": "But he's alive, hiding in a bedsit next door, with a passport as John Jones.", "visual": "evidence", "label": "Alias: John Jones"},
+  {"text": "In 2007, he walks into a London police station, claiming amnesia.", "visual": "calendar", "label": "2007"},
+  {"text": "Then a newspaper prints a photo: the couple, smiling in Panama, in 2006.", "visual": "news", "label": "Alive in Panama"},
+  {"text": "He pleads guilty to fraud, and his wife is convicted. Both get over six years.", "visual": "court", "label": "Guilty, 2008"},
+  {"text": "Their own sons thought he'd drowned.", "visual": "board", "label": "The sons never knew"}
+ ]}

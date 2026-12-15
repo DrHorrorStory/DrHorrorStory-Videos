@@ -1,0 +1,13 @@
+{"title": "The Maple Syrup Heist", "narrator": "A",
+ "cover_text": "Eighteen million dollars of syrup, swapped for water",
+ "scenes": [
+  {"text": "Thieves stole about eighteen million dollars of maple syrup, and swapped it for water.", "visual": "file", "label": "Quebec, 2011-2012"},
+  {"text": "The syrup sits in a Quebec warehouse, part of a strategic reserve.", "visual": "map", "label": "SAINT-LOUIS-DE-BLANDFORD"},
+  {"text": "For months, thieves siphon syrup out of the barrels and refill them with water.", "visual": "car", "label": "Syrup out, water in"},
+  {"text": "In July 2012, an inspector checks a barrel that should weigh nearly six hundred pounds. It's empty.", "visual": "calendar", "label": "JULY 2012"},
+  {"text": "About nine thousand five hundred barrels of syrup are gone.", "visual": "evidence", "label": "~9,500 barrels"},
+  {"text": "Police trace the syrup, sold off to New Brunswick and the United States.", "visual": "police", "label": "Quebec police"},
+  {"text": "The ringleader, Richard Vallières, gets eight years in prison.", "visual": "court", "label": "Guilty: 8 years"},
+  {"text": "In 2022, Canada's Supreme Court rules he owes a fine of over nine million dollars.", "visual": "news", "label": "Fine: $9 million+"},
+  {"text": "History calls it the Great Canadian Maple Syrup Heist.", "visual": "board", "label": "Sticky fingers"}
+ ]}

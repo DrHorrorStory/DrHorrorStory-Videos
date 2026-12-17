@@ -1,0 +1,17 @@
+{
+  "title": "The Forger and Göring",
+  "cover_text": "He had to prove his Vermeer was fake",
+  "narrator": "D",
+  "scenes": [
+    {"text": "In 1945, a Dutch painter's best defense was proving he was a fraud.", "visual": "file", "label": "Amsterdam, 1945"},
+    {"text": "Han van Meegeren is arrested that May, accused of selling a Vermeer to Hermann Göring.", "visual": "police", "label": "Arrested: May 1945"},
+    {"text": "Göring traded more than a hundred looted paintings for it. Collaboration could mean death.", "visual": "board", "label": "Göring's Vermeer"},
+    {"text": "So van Meegeren confesses. He painted it himself.", "visual": "silhouette", "label": "The forger"},
+    {"text": "His fake Supper at Emmaus was hailed as a Vermeer masterpiece in 1937, and sold for over half a million guilders.", "visual": "news", "label": "Lost Vermeer found"},
+    {"text": "To prove it, he paints a new one while witnesses watch.", "visual": "jail", "label": "Painted under watch"},
+    {"text": "Scientists find modern paint hardeners in his canvases, and bottles in his studio.", "visual": "evidence", "label": "Modern resin"},
+    {"text": "November 1947. The collaboration charge is gone. Convicted of forgery and fraud, he gets one year.", "visual": "court", "label": "One year: forgery"},
+    {"text": "Weeks later, he dies of a heart attack.", "visual": "calendar", "label": "Dec 1947"},
+    {"text": "Accused of helping the Nazis, he's remembered as the forger who fooled Göring.", "visual": "file", "label": "Forger, not traitor"}
+  ]
+}

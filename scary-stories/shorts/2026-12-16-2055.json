@@ -1,0 +1,57 @@
+{
+ "title": "The Phantom of Heilbronn",
+ "cover_text": "Police hunted a killer who never existed",
+ "narrator": "A",
+ "scenes": [
+  {
+   "text": "Police across three countries hunted a female serial killer who never existed.",
+   "visual": "file",
+   "label": "Woman without a face"
+  },
+  {
+   "text": "In 1993, one woman's DNA turns up at a crime scene in Germany.",
+   "visual": "calendar",
+   "label": "1993"
+  },
+  {
+   "text": "Then again and again. About forty crime scenes in Germany, Austria and France.",
+   "visual": "map",
+   "label": "40 crime scenes"
+  },
+  {
+   "text": "In 2007, a young police officer is killed in Heilbronn. The same DNA is found.",
+   "visual": "police",
+   "label": "Heilbronn, 2007"
+  },
+  {
+   "text": "They call her the Phantom of Heilbronn. The reward hits three hundred thousand euros.",
+   "visual": "news",
+   "label": "300,000 euro reward"
+  },
+  {
+   "text": "But no camera ever catches her.",
+   "visual": "board",
+   "label": "No pattern"
+  },
+  {
+   "text": "In 2009, her DNA appears on a male asylum seeker's file. Impossible.",
+   "visual": "file",
+   "label": "Male sample?"
+  },
+  {
+   "text": "The cotton swabs were contaminated before they were ever used.",
+   "visual": "evidence",
+   "label": "Cotton swabs"
+  },
+  {
+   "text": "The phantom was a worker who packed them. She'd done nothing wrong.",
+   "visual": "silhouette",
+   "label": "Packing worker"
+  },
+  {
+   "text": "Today, a global standard keeps forensic swabs free of human DNA.",
+   "visual": "timeline",
+   "label": "ISO 18385"
+  }
+ ]
+}

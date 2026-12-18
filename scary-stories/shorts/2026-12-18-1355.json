@@ -1,0 +1,13 @@
+{"title": "The Qualtrough Call", "narrator": "D",
+ "cover_text": "The caller gave an address that didn't exist",
+ "scenes": [
+  {"text": "A stranger sends a man to an address that does not exist. That same night, the man finds his wife dead.", "visual": "silhouette", "label": "The caller"},
+  {"text": "Liverpool, January 1931. Someone phones a chess club with a message for William Wallace. The caller says his name is Qualtrough.", "visual": "tape", "label": "R. M. Qualtrough"},
+  {"text": "Come to twenty-five Menlove Gardens East, tomorrow evening.", "visual": "map", "label": "Menlove Gardens East"},
+  {"text": "Wallace crosses the city by tram. He finds Menlove Gardens North, South and West. There is no East.", "visual": "board", "label": "No such address"},
+  {"text": "Back home, he finds his wife Julia murdered in the parlour.", "visual": "police", "label": "Anfield, Liverpool"},
+  {"text": "Police trace the call to a phone box a few hundred yards from his house. They accuse him of inventing Qualtrough as an alibi.", "visual": "evidence", "label": "The phone box"},
+  {"text": "No weapon is found. The man who took the call says it wasn't Wallace's voice. The jury still says guilty, and he's sentenced to death.", "visual": "court", "label": "Guilty"},
+  {"text": "But in May 1931, the appeal court quashes the verdict for lack of evidence. Wallace walks free.", "visual": "news", "label": "Conviction quashed"},
+  {"text": "The caller has never been identified. And the murder is still unsolved.", "visual": "file", "label": "Unsolved since 1931"}
+ ]}

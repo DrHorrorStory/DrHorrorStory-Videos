@@ -1,0 +1,14 @@
+{"title": "The Brink's-Mat Heist", "narrator": "D",
+ "cover_text": "They came for cash and found three tonnes of gold",
+ "scenes": [
+  {"text": "Six robbers raid a warehouse expecting cash, and drive off with three tonnes of gold.", "visual": "file", "label": "Brink's-Mat, 1983"},
+  {"text": "It's dawn on November twenty-sixth, 1983, at a Brink's-Mat depot near Heathrow Airport.", "visual": "map", "label": "Heathrow, London"},
+  {"text": "A security guard on the inside has helped them get in.", "visual": "silhouette", "label": "Inside man"},
+  {"text": "In the vault, they find nearly seven thousand gold bars, worth twenty-six million pounds.", "visual": "evidence", "label": "£26 million in gold"},
+  {"text": "They load the boxes and are gone.", "visual": "car", "label": "Getaway"},
+  {"text": "Detectives dig into the guard, and find his brother-in-law in their files.", "visual": "board", "label": "Brother-in-law"},
+  {"text": "Within two weeks, the guard confesses and names a robber.", "visual": "tape", "label": "Confession"},
+  {"text": "Two robbers get twenty-five years each. The guard gets six.", "visual": "court", "label": "25 years"},
+  {"text": "But the gold is already being melted down, mixed with copper, and sold back into the market.", "visual": "timeline", "label": "Melted down"},
+  {"text": "Decades later, much of that gold has never been found.", "visual": "news", "label": "Gold still missing"}
+ ]}

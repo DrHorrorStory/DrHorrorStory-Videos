@@ -1,0 +1,52 @@
+{
+ "title": "The Millennium Dome Raid",
+ "narrator": "D",
+ "cover_text": "They rammed the Dome for a diamond. Police were waiting.",
+ "scenes": [
+  {
+   "text": "Robbers smash a digger into London's Millennium Dome for a two hundred million pound diamond. The police are waiting.",
+   "visual": "file",
+   "label": "\u00a3200 million target"
+  },
+  {
+   "text": "The prize: the Millennium Star, two hundred and three carats, in the De Beers vault.",
+   "visual": "map",
+   "label": "Millennium Dome, London"
+  },
+  {
+   "text": "Detectives are already watching this gang, and see them scouting the Dome.",
+   "visual": "silhouette",
+   "label": "Under surveillance"
+  },
+  {
+   "text": "So police swap the real diamonds for replicas, and hide officers dressed as staff.",
+   "visual": "evidence",
+   "label": "Replicas"
+  },
+  {
+   "text": "On November 7, 2000, the digger crashes through the fence.",
+   "visual": "calendar",
+   "label": "Nov 7 2000"
+  },
+  {
+   "text": "Men in gas masks set off smoke bombs and break into the vault.",
+   "visual": "board",
+   "label": "Smoke bombs"
+  },
+  {
+   "text": "Over a hundred officers close in. Their getaway speedboat on the Thames goes nowhere.",
+   "visual": "police",
+   "label": "Over 100 officers"
+  },
+  {
+   "text": "In 2002, the two ringleaders get eighteen years each.",
+   "visual": "court",
+   "label": "18 years"
+  },
+  {
+   "text": "And the diamonds they almost grabbed? Fakes, all along.",
+   "visual": "news",
+   "label": "They grabbed fakes"
+  }
+ ]
+}

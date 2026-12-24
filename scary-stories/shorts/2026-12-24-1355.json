@@ -1,0 +1,13 @@
+{"title": "The Untested Bandana", "narrator": "D",
+ "cover_text": "The clue that sat untested for 25 years",
+ "scenes": [
+  {"text": "A bloody bandana sat untested for decades while an innocent man served life.", "visual": "file", "label": "Williamson County, TX"},
+  {"text": "August 1986. Christine Morton is killed in her home near Austin, Texas.", "visual": "calendar", "label": "AUG 13 1986"},
+  {"text": "Police focus on her husband, Michael. He's convicted of murder and sentenced to life.", "visual": "court", "label": "Life sentence"},
+  {"text": "But police had found a bloody bandana near the house. No one tests it.", "visual": "evidence", "label": "The bandana"},
+  {"text": "His lawyers request DNA testing. Prosecutors fight it for years, until a court orders it.", "visual": "timeline", "label": "2005-2011"},
+  {"text": "In 2011, the results: Christine's blood, and another man's DNA. A felon named Mark Alan Norwood.", "visual": "board", "label": "DNA match"},
+  {"text": "Michael walks free after nearly twenty-five years.", "visual": "jail", "label": "Freed Oct 4 2011"},
+  {"text": "Investigators link Norwood to another killing, in Austin in 1988.", "visual": "police", "label": "Austin, 1988"},
+  {"text": "He's convicted of both murders. And Texas passes the Michael Morton Act, opening case files to defendants.", "visual": "news", "label": "Michael Morton Act"}
+ ]}

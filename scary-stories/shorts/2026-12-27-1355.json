@@ -1,0 +1,14 @@
+{"title": "The Golden Salt Cellar",
+ "cover_text": "The alarm went off. The guards ignored it.",
+ "narrator": "A",
+ "scenes": [
+  {"text": "A sixty million dollar masterpiece is stolen, and the alarm actually goes off.", "visual": "news", "label": "Museum robbed"},
+  {"text": "Vienna, May 2003. A man climbs scaffolding and smashes a museum window.", "visual": "calendar", "label": "MAY 2003"},
+  {"text": "He takes the Saliera, a golden salt cellar Cellini made for the King of France.", "visual": "evidence", "label": "Cellini Saliera"},
+  {"text": "The alarm sounds. Guards decide it's false. Nobody checks until morning.", "visual": "police", "label": "False alarm?"},
+  {"text": "Later, a ransom demand arrives by text message.", "visual": "tape", "label": "Ransom text"},
+  {"text": "Detectives trace the phone. A store camera filmed the man who bought it.", "visual": "silhouette", "label": "Who bought the phone?"},
+  {"text": "Police release the photos, and he turns himself in.", "visual": "file", "label": "January 2006"},
+  {"text": "He's a fifty-year-old alarm expert, and he leads police to the treasure, buried in a forest.", "visual": "map", "label": "Forest near Zwettl"},
+  {"text": "He gets five years, caught not by an alarm, but by a camera.", "visual": "court", "label": "Convicted: 5 years"}
+ ]}

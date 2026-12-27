@@ -1,0 +1,16 @@
+{
+  "title": "The Outlaw in the Cave",
+  "cover_text": "DNA named the body in the cave: a 1916 jailbreaker",
+  "narrator": "A",
+  "scenes": [
+    {"text": "A body hidden in an Idaho cave belonged to an outlaw who broke out of jail in 1916.", "visual": "map", "label": "Eastern Idaho"},
+    {"text": "In 1979, arrowhead hunters find human remains wrapped in burlap inside a cave.", "visual": "evidence", "label": "1979"},
+    {"text": "Twelve years later, more remains turn up. Still no name.", "visual": "calendar", "label": "1991"},
+    {"text": "In 2019, the DNA Doe Project builds his family tree from DNA.", "visual": "board", "label": "DNA Doe Project"},
+    {"text": "It leads to a living grandson, and a name: Joseph Henry Loveless, born in 1870.", "visual": "file", "label": "Joseph H. Loveless"},
+    {"text": "A bootlegger with fake names like Walt Cairns.", "visual": "silhouette", "label": "Alias: Walt Cairns"},
+    {"text": "In May 1916, he's arrested for killing his wife, Agnes.", "visual": "police", "label": "May 1916"},
+    {"text": "Soon after, he saws through his cell bars with a blade hidden in his shoe, and disappears.", "visual": "jail", "label": "Escaped"},
+    {"text": "He likely died that same year. Who killed him remains a mystery.", "visual": "news", "label": "Who killed him?"}
+  ]
+}

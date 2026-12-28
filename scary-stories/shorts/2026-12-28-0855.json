@@ -1,0 +1,12 @@
+{"title": "Where Is Jimmy Hoffa?", "cover_text": "He walked into a parking lot and vanished forever", "narrator": "A",
+ "scenes": [
+  {"text": "In 1975, one of America's most powerful men walks into a parking lot and vanishes.", "visual": "silhouette", "label": "July 30, 1975"},
+  {"text": "He's Jimmy Hoffa, former boss of the Teamsters union.", "visual": "file", "label": "Jimmy Hoffa"},
+  {"text": "He's outside a restaurant near Detroit, waiting to meet two reputed mob figures.", "visual": "map", "label": "Bloomfield Twp, Mich."},
+  {"text": "At two fifteen, he calls his wife. Nobody has shown up.", "visual": "tape", "label": "2:15 PM call"},
+  {"text": "Then he's gone. Only his car is left in the lot.", "visual": "car", "label": "Car left in the lot"},
+  {"text": "Years later, DNA ties a hair found in a car to Hoffa. Still, no charges.", "visual": "evidence", "label": "DNA match"},
+  {"text": "Agents dig up a horse farm, a field, and land under a New Jersey bridge. Nothing.", "visual": "police", "label": "Farm. Field. Bridge."},
+  {"text": "He's declared legally dead in 1982.", "visual": "calendar", "label": "1982"},
+  {"text": "Over fifty years on, the FBI case is still open. So where is Jimmy Hoffa?", "visual": "news", "label": "Still unsolved"}
+ ]}

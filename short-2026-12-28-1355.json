@@ -1,0 +1,16 @@
+{
+  "title": "The Blindfolded Witness",
+  "cover_text": "He helped catch his kidnappers while blindfolded",
+  "narrator": "D",
+  "scenes": [
+    {"text": "A kidnapped oil millionaire helped catch his own kidnappers, while blindfolded.", "visual": "file", "label": "Urschel kidnapping"},
+    {"text": "Oklahoma City, July 1933. Armed men interrupt Charles Urschel's bridge game and take him at gunpoint.", "visual": "calendar", "label": "JULY 1933"},
+    {"text": "Blindfolded, he listens to every sound and leaves his fingerprints wherever he can reach.", "visual": "silhouette", "label": "Blindfolded"},
+    {"text": "And he notices a plane passing overhead at the same times every day.", "visual": "timeline", "label": "SAME TIME"},
+    {"text": "After a two hundred thousand dollar ransom is paid, he's released.", "visual": "news", "label": "$200,000 ransom"},
+    {"text": "Federal agents use his clues to find the hideout, a farmhouse in Paradise, Texas.", "visual": "map", "label": "Paradise, Texas"},
+    {"text": "Then the ringleader, George 'Machine Gun' Kelly, is caught in Memphis. Legend says he shouted, 'Don't shoot, G-Men!'", "visual": "police", "label": "Memphis, Sept 1933"},
+    {"text": "Kelly and his wife get life in prison, in the first big case under the new federal kidnapping law.", "visual": "court", "label": "Life sentences"},
+    {"text": "Twenty-one people are convicted, because one hostage paid attention.", "visual": "jail", "label": "21 convicted"}
+  ]
+}

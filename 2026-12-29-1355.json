@@ -1,0 +1,17 @@
+{
+  "title": "Houdini Hinds",
+  "cover_text": "He escaped three times, then sued his arresting detective",
+  "narrator": "A",
+  "scenes": [
+    {"text": "He escapes custody three times, then sues the detective who arrested him, and wins.", "visual": "file", "label": "Alfred Hinds"},
+    {"text": "London, 1953. Alfred Hinds gets twelve years for a jewel robbery. He swears he's innocent.", "visual": "court", "label": "12 years · 1953"},
+    {"text": "In 1955, he slips through locked doors and over a twenty-foot prison wall.", "visual": "jail", "label": "Nottingham Prison"},
+    {"text": "Eight months on the run end in his capture.", "visual": "map", "label": "Ireland"},
+    {"text": "At London's law courts, guards take him to the toilet. A smuggled padlock locks them inside.", "visual": "evidence", "label": "One padlock"},
+    {"text": "He's caught five hours later.", "visual": "police", "label": "Caught in 5 hours"},
+    {"text": "Then he escapes Chelmsford Prison and sells used cars in Ireland for almost two years.", "visual": "calendar", "label": "Chelmsford"},
+    {"text": "A chance stop in an unregistered car ends it.", "visual": "car", "label": "Unregistered car"},
+    {"text": "In 1964, he sues the retired Flying Squad chief who wrote that he was guilty. The detective can't prove it.", "visual": "news", "label": "Libel win 1964"},
+    {"text": "Houdini Hinds wins.", "visual": "silhouette", "label": "Houdini Hinds"}
+  ]
+}

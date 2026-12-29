@@ -1,0 +1,52 @@
+{
+ "title": "The Crown Jewel Heist",
+ "cover_text": "Thieves robbed France's crown jewels for nights",
+ "narrator": "A",
+ "scenes": [
+  {
+   "text": "In September 1792, thieves rob the French Crown Jewels for several nights straight.",
+   "visual": "news",
+   "label": "Crown Jewels stolen"
+  },
+  {
+   "text": "Paris is in revolution. The royal treasure sits in a storehouse on today's Place de la Concorde.",
+   "visual": "map",
+   "label": "Paris, 1792"
+  },
+  {
+   "text": "From September eleventh, men climb the front and slip in through a window.",
+   "visual": "calendar",
+   "label": "Sept 11"
+  },
+  {
+   "text": "Night after night, they take most of the jewels.",
+   "visual": "evidence",
+   "label": "The French Blue"
+  },
+  {
+   "text": "On the sixteenth, a patrol catches some with pockets full of stones.",
+   "visual": "police",
+   "label": "Caught Sept 16"
+  },
+  {
+   "text": "Five go to the guillotine.",
+   "visual": "court",
+   "label": "5 executed"
+  },
+  {
+   "text": "The Regent diamond comes back. The French Blue vanishes.",
+   "visual": "file",
+   "label": "Missing"
+  },
+  {
+   "text": "In 1812, a big blue diamond surfaces in London.",
+   "visual": "silhouette",
+   "label": "London, 1812"
+  },
+  {
+   "text": "In 2005, Smithsonian experts conclude it's the French Blue, recut. Today we call it the Hope Diamond.",
+   "visual": "timeline",
+   "label": "Hope Diamond"
+  }
+ ]
+}

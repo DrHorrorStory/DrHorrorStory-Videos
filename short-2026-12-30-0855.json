@@ -1,0 +1,13 @@
+{"title": "The Face Powder Clue", "narrator": "A",
+ "cover_text": "A perfect alibi, undone by his fingernails",
+ "scenes": [
+  {"text": "In 1912, a killer's perfect alibi is undone by face powder under his fingernails.", "visual": "file", "label": "Lyon, France 1912"},
+  {"text": "Marie Latelle is found dead in her parents' home. Suspicion falls on her boyfriend, a bank clerk named Emile Gourbin.", "visual": "police", "label": "Prime suspect"},
+  {"text": "But Gourbin has an alibi. He spent the night playing cards with friends.", "visual": "silhouette", "label": "The alibi"},
+  {"text": "Enter Edmond Locard, who runs an early police crime lab in two attic rooms.", "visual": "board", "label": "Edmond Locard"},
+  {"text": "Locard scrapes under Gourbin's fingernails and finds a fine pink dust.", "visual": "evidence", "label": "Pink dust"},
+  {"text": "It's face powder. Zinc oxide, bismuth and a red pigment.", "visual": "news", "label": "It's face powder"},
+  {"text": "A local chemist says he mixed that blend for one customer. Marie Latelle.", "visual": "map", "label": "Lyon chemist"},
+  {"text": "Confronted, Gourbin confesses. He had tampered with the clock to fool his friends.", "visual": "tape", "label": "Confession"},
+  {"text": "Locard's idea is still taught today. Every contact leaves a trace.", "visual": "timeline", "label": "Leaves a trace"}
+ ]}

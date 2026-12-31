@@ -1,0 +1,14 @@
+{"title": "Casanova's Escape",
+ "cover_text": "He smuggled his escape tool under macaroni",
+ "narrator": "D",
+ "scenes": [
+  {"text": "To escape Venice's most feared prison, Giacomo Casanova hides his tool under a plate of macaroni.", "visual": "file", "label": "Giacomo Casanova"},
+  {"text": "In 1755, the Inquisition locks him in the Leads, attic cells under the roof of the Doge's Palace. No trial.", "visual": "jail", "label": "The Leads, 1755"},
+  {"text": "He sharpens an iron bar into a spike and digs through his floor.", "visual": "evidence", "label": "Iron spike"},
+  {"text": "Days before he breaks through, he's moved to a new cell.", "visual": "calendar", "label": "New cell"},
+  {"text": "So he teams up with a monk next door, Father Balbi. The spike goes over inside a Bible, under buttered macaroni. The jailer watches the butter, not the book.", "visual": "board", "label": "Father Balbi"},
+  {"text": "Balbi cuts through both ceilings. On Halloween night, 1756, they climb onto the roof.", "visual": "map", "label": "Doge's Palace roof"},
+  {"text": "They break back in, drop down on a bedsheet rope, and change clothes.", "visual": "silhouette", "label": "Bedsheet rope"},
+  {"text": "At dawn, they tell a guard they were locked in by mistake. He opens the door, and they flee by gondola.", "visual": "timeline", "label": "By gondola"},
+  {"text": "Was it really that smooth? The only full account is Casanova's own.", "visual": "news", "label": "His own story"}
+ ]}

@@ -1,0 +1,17 @@
+{
+  "title": "Pappygate Bourbon Heist",
+  "cover_text": "The rarest bourbon vanished. The thief worked there.",
+  "narrator": "D",
+  "scenes": [
+    {"text": "In 2013, about two hundred bottles of America's most wanted bourbon vanish from a Kentucky distillery.", "visual": "news", "label": "Pappy vanishes"},
+    {"text": "It's rare Pappy Van Winkle, worth about twenty-six thousand dollars.", "visual": "evidence", "label": "$26,000"},
+    {"text": "The sheriff offers a ten thousand dollar reward. Nobody is caught.", "visual": "police", "label": "$10,000 reward"},
+    {"text": "Then, in 2015, an anonymous tip says stolen Wild Turkey barrels are stashed on a man's property.", "visual": "tape", "label": "Anonymous tip"},
+    {"text": "Deputies find barrels behind a shed.", "visual": "map", "label": "Franklin County, KY"},
+    {"text": "The man is Toby Curtsinger, a longtime Buffalo Trace worker.", "visual": "silhouette", "label": "The insider"},
+    {"text": "Prosecutors say he hauled barrels away in his pickup under a tarp, selling the bourbon through a ring of buyers.", "visual": "car", "label": "Pickup + tarp"},
+    {"text": "The ring is charged as a criminal syndicate. Curtsinger pleads guilty.", "visual": "court", "label": "Guilty plea 2017"},
+    {"text": "He gets fifteen years, but after about thirty days a judge grants shock probation.", "visual": "jail", "label": "15 yrs to 30 days"},
+    {"text": "The recovered whiskey alone? Worth at least a hundred thousand dollars.", "visual": "board", "label": "$100,000+"}
+  ]
+}

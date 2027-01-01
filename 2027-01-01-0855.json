@@ -1,0 +1,14 @@
+{"title": "The Fake Napoleon News",
+ "cover_text": "One fake officer sent London's stock market soaring",
+ "narrator": "A",
+ "scenes": [
+  {"text": "In 1814, one fake officer sends London's stock market soaring with a single lie.", "visual": "calendar", "label": "1814"},
+  {"text": "At a Dover inn, a man calling himself Colonel du Bourg brings news. Napoleon is dead.", "visual": "map", "label": "DOVER, 21 FEB 1814"},
+  {"text": "He heads for London, repeating the story at inns along the way.", "visual": "silhouette", "label": "Colonel du Bourg"},
+  {"text": "French officers are seen celebrating. Government stocks shoot up.", "visual": "board", "label": "STOCKS SOAR"},
+  {"text": "By afternoon, it's declared false. Prices crash back.", "visual": "news", "label": "Napoleon alive"},
+  {"text": "Investigators find huge holdings bought the week before, sold that day.", "visual": "evidence", "label": "BOUGHT A WEEK EARLIER"},
+  {"text": "The colonel was Captain de Berenger. Behind the trades: a speculator, his broker, and his nephew, naval hero Lord Cochrane.", "visual": "file", "label": "DE BERENGER"},
+  {"text": "All convicted. A year in prison each.", "visual": "court", "label": "GUILTY"},
+  {"text": "Cochrane swore he was innocent. In 1832, he was pardoned.", "visual": "jail", "label": "PARDONED 1832"}
+ ]}

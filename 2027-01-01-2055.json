@@ -1,0 +1,15 @@
+{"title": "The Libby Prison Tunnel",
+ "cover_text": "109 officers, one tunnel, dug with a spittoon",
+ "narrator": "A",
+ "scenes": [
+  {"text": "In 1864, a hundred and nine Union officers escape a Confederate prison through a tunnel dug with help from a spittoon.", "visual": "news", "label": "109 Officers Escape"},
+  {"text": "This is Libby Prison, a converted warehouse in Richmond, Virginia.", "visual": "map", "label": "Richmond, Virginia"},
+  {"text": "Colonel Thomas Rose wants out. Early attempts fail.", "visual": "silhouette", "label": "Col. Thomas Rose"},
+  {"text": "So his team breaks in behind a kitchen stove, down into a cellar called Rat Hell.", "visual": "evidence", "label": "Rat Hell"},
+  {"text": "For weeks they dig, hauling dirt out in a wooden spittoon.", "visual": "timeline", "label": "Weeks digging"},
+  {"text": "On February ninth, the tunnel breaks out beside a tobacco warehouse.", "visual": "calendar", "label": "Feb 9"},
+  {"text": "Officer after officer crawls through.", "visual": "jail", "label": "109 out"},
+  {"text": "Fifty-nine reach Union lines. Two drown. The rest are recaptured.", "visual": "board", "label": "59 make it"},
+  {"text": "Even Rose is caught, then freed in a prisoner exchange that spring.", "visual": "police", "label": "Recaptured"},
+  {"text": "Weeks in the dark, for one night of freedom.", "visual": "file", "label": "Escape: Feb 1864"}
+ ]}
